@@ -97,28 +97,40 @@ Model Context Protocol servers that expose the API to agents.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Ai Squared Openapi Overlay](https://apis.io/overlays/ai-squared/ai-squared-openapi-overlay/)
+- [AI Squared Openapi Overlay](https://apis.io/overlays/ai-squared/ai-squared-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AI Squared API Rules](https://apis.io/rules/ai-squared/ai-squared-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ai Squared Authentication](https://apis.io/security/ai-squared/ai-squared-authentication/)
-- [Ai Squared Domain Security](https://apis.io/security/ai-squared/ai-squared-domain-security/)
-- [Ai Squared Trust Center](https://apis.io/security/ai-squared/ai-squared-trust-center/)
-- [Ai Squared Vulnerability Disclosure](https://apis.io/security/ai-squared/ai-squared-vulnerability-disclosure/)
+- [AI Squared Authentication](https://apis.io/security/ai-squared/ai-squared-authentication/)
+- [AI Squared Domain Security](https://apis.io/security/ai-squared/ai-squared-domain-security/)
+- [AI Squared Trust Center](https://apis.io/security/ai-squared/ai-squared-trust-center/)
+- [AI Squared Vulnerability Disclosure](https://apis.io/security/ai-squared/ai-squared-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ai Squared Plans Pricing](https://apis.io/plans/ai-squared/ai-squared-plans-pricing/)
+- [AI Squared Plans Pricing](https://apis.io/plans/ai-squared/ai-squared-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ai Squared Rate Limits](https://apis.io/rate-limits/ai-squared/ai-squared-rate-limits/)
+- [AI Squared Rate Limits](https://apis.io/rate-limits/ai-squared/ai-squared-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [AI Squared Finops](https://apis.io/finops/ai-squared/ai-squared-finops/)
 
 ## Where to find this API
 
@@ -140,18 +152,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 57.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.0** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
-| Contract quality | 49.0 |
-| Contract governance | 4.5 |
-| Operational transparency | 50.0 |
+| Contract quality | 54.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 71.4 |
-| Access clarity | 71.1 |
+| Access clarity | 74.5 |
 
-**Agent readiness 34.5** — agent-ready
+**Agent readiness 36.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,6 +188,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
 **Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
 
