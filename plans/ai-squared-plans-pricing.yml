@@ -1,0 +1,62 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://aisquared.ai/pricing/
+sources:
+- https://aisquared.ai/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: negotiated
+delivery:
+  delivery: managed+licensed
+  method: page
+  read: '2026-10-28'
+  evidence: DEPLOYMENT SaaS or on-premises
+published: false
+note: No numeric prices; all plans say REQUEST PRICING and FAQ states pricing is via custom quote.
+plan_count: 3
+plans:
+- name: Enterprise
+  price_text: REQUEST PRICING
+  period: none
+  included_quota: SaaS or on-premises deployment; Unlimited Business users; Seats based on your agreement;
+    Standard support
+- name: Federal
+  price_text: REQUEST PRICING
+  period: none
+  included_quota: On-premises or customer VPC; user access set based on program needs; Standard support
+- name: Sparx
+  price_text: REQUEST PRICING
+  period: none
+  included_quota: SaaS; set number of users; selected connectors; shared storage pool; Chat with your
+    data using RAG
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models: []
+  units: []
+  plans:
+  - name: Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Federal
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Sparx
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
